@@ -7,7 +7,7 @@ Before
 ## Request Message Structure
 
 [not secured]
-3 bytes - size (max 5mb);
+4 bytes - size (max 5mb);
 
 [secured]
 3 bytes - player id;

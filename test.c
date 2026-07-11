@@ -1,5 +1,7 @@
 #include "concurrent-list.h"
 #include <stdio.h>
+#include <time.h>
+#include <stdint.h>
 
 void print(void* addr) {
     printf("%d\n", *(int *)addr);
@@ -7,6 +9,13 @@ void print(void* addr) {
 
 int main(int argc, char *argv[])
 {
+    time_t seconds = time(NULL);
+    uint64_t timestamp = (uint64_t)(seconds % 86400);
+
+    printf("%i\n", timestamp);
+    printf("%x\n", timestamp);
+    printf("%x\n", 11);
+/*
     ConcurrentList newList = concurrent_list_init();
     int port = 0;
 
@@ -21,7 +30,7 @@ int main(int argc, char *argv[])
 
 
     concurrent_foreach(&newList, print);
-
+*/
     //printf("%d \n", result);
     return 1;
 }
